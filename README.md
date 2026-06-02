@@ -16,6 +16,7 @@ Site desenvolvido com foco em conversão, credibilidade e experiência do usuár
 - **CSS3** — variáveis, grid, flexbox, animações, responsividade
 - **JavaScript** vanilla — sem frameworks ou dependências externas
 - **Google Fonts** — Cormorant Garamond + Manrope
+- **Google Analytics 4** — rastreamento de tráfego e comportamento (ID: `G-WSV58JJ3FM`)
 
 ---
 
@@ -63,7 +64,7 @@ Não requer build ou instalação. Basta abrir o `index.html` em um navegador ou
 
 ```bash
 # Clonar o repositório
-git clone https://github.com/seu-usuario/william-weiss.git
+git clone https://github.com/gweissrs/william-weiss.git
 
 # Abrir no navegador
 open index.html
@@ -78,6 +79,7 @@ open index.html
 - **IntersectionObserver** — animações de reveal sem impacto na performance
 - **mix-blend-mode** — tratamento de logos com fundo preto sem edição de imagem
 - **Cormorant Garamond + Manrope** — combinação editorial premium com legibilidade digital
+- **Google Analytics 4 via gtag.js** — script assíncrono no `<head>` para não bloquear renderização
 
 ---
 
